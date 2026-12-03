@@ -38,15 +38,6 @@
 
 ## 📌 Featured work
 
-<div align="center">
-  <a href="https://github.com/8O80/PHP-Project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=8O80&repo=PHP-Project&theme=transparent&hide_border=true" alt="PHP Project" />
-  </a>
-  <a href="https://github.com/8O80/github-emoji-picker">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=8O80&repo=github-emoji-picker&theme=transparent&hide_border=true" alt="github-emoji-picker" />
-  </a>
-</div>
-
 ### Selected projects
 
 - **[Inventory Request System](https://github.com/8O80/PHP-Project)** — Team Laravel project covering inventory requests, approvals, stock handling, filtering, and server-side validation.
@@ -69,17 +60,16 @@
 ## 📊 GitHub analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=8O80&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=8O80&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
+  <a href="https://github.com/8O80#contributions">
+    <img width="100%" src="assets/github-analytics.svg" alt="Public GitHub statistics, refreshed daily" />
+  </a>
 </div>
 
 <div align="center">
   <img height="170" src="https://streak-stats.demolab.com?user=8O80&theme=transparent&hide_border=true" alt="GitHub streak" />
 </div>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=8O80&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" />
-</div>
+[View my native GitHub contribution calendar →](https://github.com/8O80#contributions)
 
 ---
 
