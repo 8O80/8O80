@@ -1,54 +1,110 @@
-# Hi, I'm Rashed ! 👋
-A skilled proficient developer. My primary focus is on creating responsive websites and developing Discord bots
+<div align="center">
+  <img src="assets/banner.svg" alt="Rashed Alsaraireh — Computer Science, Full-Stack, Open Source" width="100%" />
 
+  [![Repositories](https://img.shields.io/badge/Public%20Projects-View%20Repositories-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/8O80?tab=repositories)
+  [![Pull Requests](https://img.shields.io/badge/Open%20Source-View%20Pull%20Requests-0891b2?style=for-the-badge&logo=git&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3A8O80)
+  [![Contact](https://img.shields.io/badge/Contact-Email%20Me-1e293b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:irashed.sar@gmail.com)
+</div>
 
-
-
-## Programming Languages
-
-<p>
-  <a href="#"><img alt="CSS" src="https://img.shields.io/badge/CSS%20-%231572B6.svg?logo=css3&logoColor=white"></a>
-  <a href="#"><img alt="HTML" src="https://img.shields.io/badge/HTML%20-%23E34F26.svg?logo=html5&logoColor=white"></a>
-  <a href="#"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?logo=javascript&logoColor=black"></a>
-  <a href="#"><img alt="React" src="https://img.shields.io/badge/React%20-%2361DAFB.svg?logo=react&logoColor=black"></a>
-  <a href="#"><img alt="Next.js" src="https://img.shields.io/badge/Next.js%20-%23000000.svg?logo=nextdotjs&logoColor=white"></a>
-  <a href="#"><img alt="Java" src="https://img.shields.io/badge/Java%20-%23007396.svg?logo=openjdk&logoColor=white"></a>
-  <a href="#"><img alt="C++" src="https://img.shields.io/badge/C%2B%2B%20-%2300599C.svg?logo=c%2B%2B&logoColor=white"></a>
+<h1 align="center">Hi, I'm Rashed 👋</h1>
+<p align="center">
+  <strong>Computer Science student at Concordia University</strong><br/>
+  Building full-stack applications, automation tools, and meaningful open-source contributions.
 </p>
-
-
-## Operating Systems
-<p>
-	<a href="#"><img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white"></a>
-	<a href="#"><img alt="Apple" src="https://img.shields.io/badge/mac%20os-000000?logo=apple&logoColor=white"></a>
-	
-</p>
-
-## Databases
-
-<p>
-  <a href="#"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white"></a>
-  <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL%20-%234479A1.svg?logo=mysql&logoColor=white"></a>
-  <a href="#"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL%20-%23336791.svg?logo=postgresql&logoColor=white"></a>
-  <a href="#"><img alt="H2 Database" src="https://img.shields.io/badge/H2%20Database%20-%23007ACC.svg?logo=databricks&logoColor=white"></a>
-</p>
-
-## Software and Tools
-<p>
-    <a href="#"><img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white"></a>
-	<a href="#"><img alt="Notepad" src="https://img.shields.io/badge/Notepad++-90E59A.svg?logo=notepad%2B%2B&logoColor=black"></a>
-	<a href="#"><img alt="Xcode" src="https://img.shields.io/badge/Xcode-007ACC?for-the-badge&logo=xcode&logoColor=white"></a>
-    <a href="#"><img alt="Xcode" src="https://img.shields.io/badge/Replit-DD1200?for-the-badge&logo=Replit&logoColor=white"></a>
-</p>
-
-
-## Connect with Me
-
 
 <p align="center">
-  <a href="https://github.com/8o80"><img alt="Github" title="Jaydeep Yadav Github" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://discord.com/channels/@me/734851759515631817"><img alt="Discord" title="iRashed Github" src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="mailto:irashed.sar@gmail.com"><img alt="Gmail" title="Jaydeep Yadav Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
- </p>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1400&color=22D3EE&center=true&vCenter=true&width=850&lines=Full-stack+development;Open-source+contributions;Developer+tooling+and+automation;Always+learning%2C+always+building" alt="Full-stack development · Open-source contributions · Developer tooling and automation" />
+</p>
 
+---
 
+## 🚀 About me
+
+- 🎓 Computer Science student at **Concordia University**
+- 💻 Interested in **full-stack development**, **backend systems**, and **developer tooling**
+- 🛠️ I enjoy building practical software, automations, and bots
+- 🌱 Currently improving my software engineering fundamentals and open-source workflow
+- 📫 Reach me at **irashed.sar@gmail.com**
+
+---
+
+## 🧰 Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,java,cpp,html,css,react,nextjs,nodejs,php,laravel,mysql,postgres,mongodb,git,github,vscode" alt="JavaScript, Java, C++, HTML, CSS, React, Next.js, Node.js, PHP, Laravel, MySQL, PostgreSQL, MongoDB, Git, GitHub and VS Code" />
+</p>
+
+---
+
+## 📌 Featured work
+
+<div align="center">
+  <a href="https://github.com/8O80/PHP-Project">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=8O80&repo=PHP-Project&theme=transparent&hide_border=true" alt="PHP Project" />
+  </a>
+  <a href="https://github.com/8O80/github-emoji-picker">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=8O80&repo=github-emoji-picker&theme=transparent&hide_border=true" alt="github-emoji-picker" />
+  </a>
+</div>
+
+### Selected projects
+
+- **[Inventory Request System](https://github.com/8O80/PHP-Project)** — Team Laravel project covering inventory requests, approvals, stock handling, filtering, and server-side validation.
+- **[github-emoji-picker](https://github.com/8O80/github-emoji-picker)** — Public fork of a searchable GitHub emoji picker.
+- **[AnyPS5 fork](https://github.com/8O80/AnyPS5)** — Open-source fork with tooling fixes and regression-test improvements.
+
+---
+
+## 🤝 Open-source contributions
+
+### AnyPS5
+
+- **[Upstream PR #18199](https://github.com/boykopovar/AnyPS5/pull/18199)** — Preserve nonstandard skip reasons in test-list output. See the PR for its current review status.
+- **[My fork pull requests](https://github.com/8O80/AnyPS5/pulls?q=is%3Apr)** — Additional work on sanitizer diagnostics, report validation, and performance comparison tooling; these are fork-side changes.
+
+[**View all my pull requests →**](https://github.com/pulls?q=is%3Apr+author%3A8O80)
+
+---
+
+## 📊 GitHub analytics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=8O80&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=8O80&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=8O80&theme=transparent&hide_border=true" alt="GitHub streak" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=8O80&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" />
+</div>
+
+---
+
+## 🐍 Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/8O80/8O80/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/8O80/8O80/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/8O80/8O80/output/github-contribution-grid-snake.svg" alt="Animated contribution snake — available after the first workflow run" />
+  </picture>
+</div>
+
+---
+
+## 🎯 Current focus
+
+- Building stronger public projects
+- Contributing to established open-source repositories
+- Growing as a software engineer through practical work
+
+---
+
+<div align="center">
+
+**Build useful software. Learn continuously. Contribute meaningfully.**
+
+</div>
