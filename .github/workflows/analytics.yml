@@ -1,0 +1,34 @@
+name: Refresh GitHub analytics
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/analytics.yml'
+      - 'scripts/update_analytics.py'
+permissions:
+  contents: write
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate public analytics
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_analytics.py
+      - name: Publish updated SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-analytics.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile analytics"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
