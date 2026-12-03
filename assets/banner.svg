@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">Rashed Alsaraireh — 8O80</title><desc id="desc">Computer Science, Full-Stack Development, Open Source. Concordia University, Montreal, Canada.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#080e1d"/><stop offset="1" stop-color="#152b48"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#0ea5e9" stop-opacity=".28"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#72c9fc" stroke-opacity=".06"/></pattern>
+<linearGradient id="accent"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+<clipPath id="clip"><rect x="1" y="1" width="1278" height="358" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)"><rect width="1280" height="360" fill="url(#bg)"/><rect width="1280" height="360" fill="url(#grid)"/><ellipse cx="1050" cy="172" rx="370" ry="290" fill="url(#glow)"/>
+<g fill="none" stroke="#60a5fa" stroke-opacity=".25" stroke-width="2"><path d="M830 0v80h90l48 48h112l53-53h147"/><path d="M1280 285h-125l-48-48h-94l-55 55H810v68"/><path d="M1005 0v35l80 80h120l75 75"/><path d="M1280 325h-102l-54-54"/><circle cx="920" cy="80" r="5" fill="#67e8f9"/><circle cx="1133" cy="75" r="5" fill="#67e8f9"/><circle cx="958" cy="292" r="5" fill="#67e8f9"/></g>
+<rect x="65" y="48" width="36" height="4" rx="2" fill="#22d3ee"/><text x="115" y="56" font-family="monospace" font-size="17" letter-spacing="2" fill="#8be9fa">DEVELOPER / 8O80</text>
+<text x="65" y="139" font-family="DejaVu Sans,Arial,sans-serif" font-size="61" font-weight="bold" letter-spacing="-2" fill="#f1f5f9">Rashed Alsaraireh</text>
+<text x="67" y="186" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#a5c4e6">Computer Science · Full-Stack · Open Source</text>
+<rect x="67" y="216" width="635" height="2" fill="#6ea8d2" opacity=".3"/>
+<text x="67" y="254" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#a4b5cb">Concordia University / Montréal, Canada</text>
+<text x="67" y="309" font-family="monospace" font-size="15" fill="#67e8f9" letter-spacing="1.2">BUILD. LEARN. CONTRIBUTE.</text>
+<g transform="translate(1025 176)"><circle r="100" fill="#0b1526" fill-opacity=".8" stroke="#396b92" stroke-width="1.5"/><circle r="82" fill="none" stroke="#67e8f9" stroke-opacity=".2" stroke-dasharray="3 9" stroke-width="2"/><path d="M-31 -32L-65 0l34 32M31 -32L65 0 31 32M13 -46L-13 46" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<rect x="0" y="354" width="1280" height="6" fill="url(#accent)"/></g><rect x="1" y="1" width="1278" height="358" rx="24" stroke="#365674" fill="none"/>
+</svg>
